@@ -1,0 +1,207 @@
+.detail-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 25px 40px;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.detail-top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.back-button {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid #333333;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  width: auto;
+}
+
+.detail-top-bar-right {
+  display: flex;
+  gap: 10px;
+}
+
+.saved-recipes-button {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid #333333;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  width: auto;
+}
+
+.save-button {
+  background-color: #0d2818;
+  color: #4caf50;
+  border: 1px solid #2e7d32;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  width: auto;
+}
+
+.back-button:hover,
+.saved-recipes-button:hover {
+  background-color: #1a1a1a;
+}
+
+
+.detail-top-section {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 35px;
+  flex-wrap: wrap;
+}
+
+.detail-image-container {
+  flex: 1;
+  min-width: 300px;
+  max-width: 420px;
+}
+
+.detail-image {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.detail-info {
+  flex: 1;
+  min-width: 300px;
+  padding-top: 5px;
+  text-align: left;
+}
+
+.badge-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.detail-category-badge {
+  background-color: #3d2a12;
+  color: #ff9800;
+  padding: 5px 14px;
+  border-radius: 15px;
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.detail-veg-badge {
+  background-color: #0d2818;
+  color: #4caf50;
+  padding: 5px 14px;
+  border-radius: 15px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.detail-nonveg-badge {
+  background-color: #3d1414;
+  color: #f44336;
+  padding: 5px 14px;
+  border-radius: 15px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.detail-info h1 {
+  font-size: 32px;
+  margin: 0 0 10px 0;
+  text-align: left;
+}
+
+.detail-servings {
+  color: #999999;
+  font-size: 14px;
+  margin: 0 0 15px 0;
+  text-align: left;
+}
+
+.full-description {
+  color: #cccccc;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+  text-align: left;
+}
+
+
+.ingredients-card {
+  background-color: #111111;
+  border: 1px solid #2a2a2a;
+  border-radius: 12px;
+  padding: 25px 30px;
+}
+
+.ingredients-card h2 {
+  font-size: 20px;
+  margin: 0 0 20px 0;
+}
+
+.ingredients-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.ingredient-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1a1a1a;
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.ingredient-name {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.ingredient-quantity {
+  color: #999999;
+  font-size: 14px;
+}
+.save-button-unsaved {
+  background-color: #ff6b35;
+  color: #ffffff;
+  border: 1px solid #ff6b35;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.save-button-unsaved:hover {
+  background-color: #e85a2a;
+}
+
+.save-button-saved {
+  background-color: #0d2818;
+  color: #4caf50;
+  border: 1px solid #2e7d32;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
